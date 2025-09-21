@@ -1,0 +1,29 @@
+pharmacy-delivery-site/
+├── public/
+│   ├── index.html
+│   ├── favicon.ico
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── header.jpg
+│   │   │   ├── some-illustration.png
+│   │   │   └── … other images
+│   │   └── css/
+│   │       └── custom.css
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── Footer.js
+│   │   ├── HeroSection.js
+│   │   ├── ContentSection.js
+│   │   ├── TableOfContents.js
+│   │   └── Article.js
+│   ├── pages/
+│   │   └── BlogPost.js
+│   ├── App.js
+│   ├── index.js
+│   └── bootstrap.bundle.min.js (or you may use via CDN)
+├── .gitignore
+├── package.json
+├── README.md
+└── tailwind.config.js (if using tailwind, optional) or other config

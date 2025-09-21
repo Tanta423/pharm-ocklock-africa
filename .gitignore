@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+
+# build output
+build/
+dist/
+
+# production local env files
+.env
+.env.local
+.env.development
+.env.test.local
+.env.example
+projectFolderStructure.txt
+compFolderStruct.txt
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# coverage testing
+coverage/
+.github/
+# cache
+.cache/
+.next/
+out/
+*.tgz
+
+# editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated
+.DS_Store
+Thumbs.db
+
